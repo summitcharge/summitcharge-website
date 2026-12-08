@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summit Charge — Portable Power Anywhere</title>
+<meta name="description" content="Summit Charge delivers on-demand battery power, emergency EV charging and off-grid energy across Kelowna and the Okanagan Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121214;
+    --bg-2:#19191d;
+    --bg-3:#1f2024;
+    --line:rgba(255,255,255,0.09);
+    --line-strong:rgba(255,255,255,0.18);
+    --ink:#f4f3f1;
+    --ink-dim:#a7a6ab;
+    --ink-faint:#737278;
+    --orange:#e8752f;
+    --orange-light:#f3964f;
+    --orange-dim:rgba(232,117,47,0.14);
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--bg); font-family:'Inter',system-ui,sans-serif; color:var(--ink);}
+  h1,h2,h3,.disp{font-family:'Poppins',system-ui,sans-serif; letter-spacing:-0.01em;}
+  a{color:var(--orange); text-decoration:none;}
+  a:hover{color:var(--orange-light);}
+  .wrap{max-width:1240px; margin:0 auto; padding-inline:40px;}
+  .btn{display:inline-flex; align-items:center; gap:10px; padding:16px 28px; border-radius:6px; font-weight:700; font-size:15px; letter-spacing:0.02em; cursor:pointer; border:2px solid transparent;}
+  .btn-fill{background:var(--orange); color:#161616;}
+  .btn-fill:hover{background:var(--orange-light); color:#161616;}
+  .btn-line{border-color:var(--line-strong); color:var(--ink);}
+  .btn-line:hover{border-color:var(--orange); color:var(--orange-light);}
+  .eyebrow{text-transform:uppercase; letter-spacing:0.16em; font-size:12px; font-weight:700; color:var(--orange);}
+  .card{background:var(--bg-2); border:1px solid var(--line); border-radius:10px;}
+  @media (max-width:640px){
+    .wrap{padding-inline:20px;}
+  }
+</style>
+</head>
+<body>
+
+<div style="width:100%; min-height:100vh; background:var(--bg); overflow:hidden; position:relative;">
+
+  <!-- ===== NAV ===== -->
+  <div style="position:sticky; top:0; z-index:40; background:rgba(18,18,20,0.88); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);">
+    <div class="wrap" style="display:flex; align-items:center; justify-content:space-between; height:84px; gap:24px; flex-wrap:wrap;">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <svg width="40" height="40" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <path d="M50 8 L72 48 L60 48 L50 29 L40 48 L28 48 Z" stroke="#e8752f" stroke-width="6" stroke-linejoin="round" fill="none"/>
+          <path d="M22 72 L40 38 L50 54 L36 54 Z" stroke="#f4f3f1" stroke-width="6" stroke-linejoin="round" fill="none"/>
+          <rect x="46" y="36" width="36" height="32" rx="5" stroke="#e8752f" stroke-width="6" fill="none"/>
+          <rect x="82" y="46" width="7" height="12" rx="2" fill="#e8752f"/>
+          <path d="M67 40 L57 58 L64 58 L55 74 L72 54 L64 54 Z" fill="#e8752f"/>
+        </svg>
+        <div style="line-height:1;">
+          <div class="disp" style="font-size:19px; font-weight:800;">SUMMIT<span style="color:#e8752f"> CHARGE</span></div>
+          <div style="font-size:10px; letter-spacing:0.18em; color:var(--ink-faint); margin-top:3px;">PORTABLE POWER ANYWHERE</div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:36px;">
+        <a href="#services" style="color:var(--ink-dim); font-size:14px; font-weight:600;">Services</a>
+        <a href="#how" style="color:var(--ink-dim); font-size:14px; font-weight:600;">How it works</a>
+        <a href="#coverage" style="color:var(--ink-dim); font-size:14px; font-weight:600;">Coverage</a>
+        <a href="#contact" style="color:var(--ink-dim); font-size:14px; font-weight:600;">Contact</a>
+      </div>
+      <a href="tel:5879999505" class="btn btn-line" style="padding:10px 18px; font-size:13px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        587-999-9505
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <div style="position:relative; border-bottom:1px solid var(--line); overflow:hidden;">
+    <svg width="520" height="520" viewBox="0 0 520 520" style="position:absolute; top:-60px; right:-60px; z-index:0;" aria-hidden="true">
+      <path d="M520 70 L380 70 L330 120 L330 190 L280 240" stroke="#e8752f" stroke-width="3" fill="none" opacity="0.55"/>
+      <path d="M520 130 L420 130 L370 180 L370 260" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.14"/>
+      <path d="M520 190 L460 190 L420 230" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.14"/>
+      <path d="M520 20 L480 20 L450 50 L450 100" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.14"/>
+      <circle cx="330" cy="190" r="6" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+      <circle cx="280" cy="240" r="5" fill="#e8752f"/>
+      <circle cx="420" cy="230" r="5" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+      <g stroke="#ffffff" stroke-width="2" opacity="0.25">
+        <line x1="392" y1="92" x2="408" y2="108"/>
+        <line x1="404" y1="92" x2="420" y2="108"/>
+        <line x1="416" y1="92" x2="432" y2="108"/>
+      </g>
+    </svg>
+    <svg width="340" height="340" viewBox="0 0 340 340" style="position:absolute; bottom:-80px; left:-80px; z-index:0;" aria-hidden="true">
+      <path d="M0 260 L100 260 L140 220 L140 160" stroke="#e8752f" stroke-width="3" fill="none" opacity="0.4"/>
+      <path d="M0 200 L60 200 L100 160" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.12"/>
+      <circle cx="140" cy="160" r="5" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+    </svg>
+
+    <div class="wrap" style="position:relative; z-index:1; padding-top:96px; padding-bottom:96px; display:flex; flex-wrap:wrap; gap:56px; align-items:center;">
+      <div style="flex:1 1 480px; min-width:0;">
+        <div class="eyebrow" style="margin-bottom:18px;">Kelowna &amp; the Okanagan Valley</div>
+        <h1 class="disp" style="font-size:56px; line-height:1.05; font-weight:800; margin:0 0 24px;">
+          Portable power,<br>
+          delivered <span style="color:#e8752f">anywhere</span><br>
+          you need it.
+        </h1>
+        <p style="font-size:17px; line-height:1.65; color:var(--ink-dim); max-width:480px; margin:0 0 36px;">
+          Summit Charge brings on-demand battery power, emergency charging and off-grid energy straight to your site — job sites, events, campsites or the side of the road. No power outlet required.
+        </p>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="#contact" class="btn btn-fill">Request Power Now</a>
+          <a href="tel:5879999505" class="btn btn-line">Call 587-999-9505</a>
+        </div>
+        <div style="display:flex; gap:28px; margin-top:44px; flex-wrap:wrap;">
+          <div style="display:flex; align-items:center; gap:10px; color:var(--ink-dim); font-size:13px; font-weight:600;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            On-demand dispatch
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:var(--ink-dim); font-size:13px; font-weight:600;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Rain, shine or off-grid
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:var(--ink-dim); font-size:13px; font-weight:600;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Locally owned, Kelowna-based
+          </div>
+        </div>
+      </div>
+
+      <div style="flex:0 1 380px; min-width:280px; display:flex; justify-content:center;">
+        <div class="card" style="width:100%; max-width:360px; padding:40px 32px; position:relative; border-color:var(--line-strong);">
+          <svg width="130" height="130" viewBox="0 0 100 100" fill="none" style="display:block; margin:0 auto 20px;" aria-hidden="true">
+            <path d="M50 8 L72 48 L60 48 L50 29 L40 48 L28 48 Z" stroke="#e8752f" stroke-width="5" stroke-linejoin="round" fill="none"/>
+            <path d="M22 72 L40 38 L50 54 L36 54 Z" stroke="#f4f3f1" stroke-width="5" stroke-linejoin="round" fill="none"/>
+            <rect x="46" y="36" width="36" height="32" rx="5" stroke="#e8752f" stroke-width="5" fill="none"/>
+            <rect x="82" y="46" width="7" height="12" rx="2" fill="#e8752f"/>
+            <path d="M67 40 L57 58 L64 58 L55 74 L72 54 L64 54 Z" fill="#e8752f"/>
+          </svg>
+          <div style="text-align:center; font-size:13px; letter-spacing:0.14em; color:var(--ink-faint); text-transform:uppercase; margin-bottom:6px;">Dispatch status</div>
+          <div style="text-align:center; font-size:20px; font-weight:700; color:var(--ink); margin-bottom:18px;">Ready in the Okanagan</div>
+          <div style="height:1px; background:var(--line); margin:0 0 18px;"></div>
+          <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--ink-dim); margin-bottom:10px;"><span>Response window</span><span style="color:var(--ink); font-weight:600;">Same day</span></div>
+          <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--ink-dim);"><span>Service area</span><span style="color:var(--ink); font-weight:600;">Kelowna + Valley</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <div id="services" class="wrap" style="padding-top:110px; padding-bottom:110px;">
+    <div style="max-width:620px; margin-bottom:56px;">
+      <div class="eyebrow" style="margin-bottom:14px;">What we do</div>
+      <h2 class="disp" style="font-size:38px; font-weight:800; margin:0 0 16px;">Four ways we keep you powered up</h2>
+      <p style="color:var(--ink-dim); font-size:16px; line-height:1.6; margin:0;">From a dead EV on the highway to a weekend festival with zero outlets, Summit Charge builds the power setup around your site — not the other way around.</p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:20px;">
+      <div class="card" style="grid-column:span 6; padding:40px; position:relative; overflow:hidden;">
+        <svg width="200" height="200" viewBox="0 0 200 200" style="position:absolute; top:-40px; right:-40px; opacity:0.5;" aria-hidden="true">
+          <path d="M200 40 L140 40 L110 70 L110 120" stroke="#e8752f" stroke-width="2" fill="none" opacity="0.4"/>
+          <circle cx="110" cy="120" r="4" fill="#e8752f"/>
+        </svg>
+        <div style="width:52px; height:52px; border-radius:8px; background:var(--orange-dim); display:flex; align-items:center; justify-content:center; margin-bottom:20px;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <h3 class="disp" style="font-size:22px; font-weight:700; margin:0 0 10px;">Emergency Roadside Charging</h3>
+        <p style="color:var(--ink-dim); font-size:15px; line-height:1.6; max-width:420px; margin:0;">Stranded with a dead EV or a flat 12-volt battery? We come to you with enough charge to get you safely to the nearest station — no tow truck required.</p>
+      </div>
+
+      <div class="card" style="grid-column:span 2; padding:32px;">
+        <div style="width:48px; height:48px; border-radius:8px; background:var(--orange-dim); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg>
+        </div>
+        <h3 class="disp" style="font-size:18px; font-weight:700; margin:0 0 8px;">Portable Power Rentals</h3>
+        <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0;">Battery packs and generators for camping, road trips and weekends off the grid.</p>
+      </div>
+
+      <div class="card" style="grid-column:span 3; padding:32px;">
+        <div style="width:48px; height:48px; border-radius:8px; background:var(--orange-dim); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21v-13l9-4 9 4v13"/><path d="M9 21v-8h6v8"/></svg>
+        </div>
+        <h3 class="disp" style="font-size:18px; font-weight:700; margin:0 0 8px;">Off-Grid &amp; Remote Power</h3>
+        <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0;">Reliable power for job sites, backcountry builds and properties beyond the grid.</p>
+      </div>
+
+      <div class="card" style="grid-column:span 3; padding:32px;">
+        <div style="width:48px; height:48px; border-radius:8px; background:var(--orange-dim); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8752f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 2v10l7 3"/></svg>
+        </div>
+        <h3 class="disp" style="font-size:18px; font-weight:700; margin:0 0 8px;">Event Power Solutions</h3>
+        <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0;">Markets, festivals and weddings — clean, quiet power wherever your layout needs it.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <div id="how" style="background:var(--bg-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding-top:100px; padding-bottom:100px;">
+    <div class="wrap">
+      <div style="max-width:560px; margin-bottom:64px;">
+        <div class="eyebrow" style="margin-bottom:14px;">How it works</div>
+        <h2 class="disp" style="font-size:36px; font-weight:800; margin:0;">Three steps to power</h2>
+      </div>
+
+      <div style="position:relative; display:flex; flex-wrap:wrap; gap:40px;">
+        <svg width="100%" height="2" style="position:absolute; top:28px; left:0; z-index:0;" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="100%" y2="1" stroke="#2c2d31" stroke-width="2" stroke-dasharray="2 10"/>
+        </svg>
+
+        <div style="flex:1 1 260px; position:relative; z-index:1;">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--bg-3); border:2px solid #e8752f; display:flex; align-items:center; justify-content:center; font-family:'Poppins'; font-weight:800; font-size:20px; color:#e8752f; margin-bottom:22px;">01</div>
+          <h3 class="disp" style="font-size:19px; font-weight:700; margin:0 0 10px;">Request a charge</h3>
+          <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0; max-width:300px;">Call, text or send your location through the site. Tell us what you're powering and we'll size the right unit.</p>
+        </div>
+
+        <div style="flex:1 1 260px; position:relative; z-index:1;">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--bg-3); border:2px solid #e8752f; display:flex; align-items:center; justify-content:center; font-family:'Poppins'; font-weight:800; font-size:20px; color:#e8752f; margin-bottom:22px;">02</div>
+          <h3 class="disp" style="font-size:19px; font-weight:700; margin:0 0 10px;">We dispatch</h3>
+          <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0; max-width:300px;">A Summit Charge unit heads your way, loaded with the right gear for roadside, event or off-grid power.</p>
+        </div>
+
+        <div style="flex:1 1 260px; position:relative; z-index:1;">
+          <div style="width:56px; height:56px; border-radius:50%; background:var(--bg-3); border:2px solid #e8752f; display:flex; align-items:center; justify-content:center; font-family:'Poppins'; font-weight:800; font-size:20px; color:#e8752f; margin-bottom:22px;">03</div>
+          <h3 class="disp" style="font-size:19px; font-weight:700; margin:0 0 10px;">You're powered up</h3>
+          <p style="color:var(--ink-dim); font-size:14px; line-height:1.6; margin:0; max-width:300px;">Back on the road, back at full voltage, or running your whole event — wherever you needed it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COVERAGE ===== -->
+  <div id="coverage" class="wrap" style="padding-top:110px; padding-bottom:110px;">
+    <div style="display:flex; flex-wrap:wrap; gap:56px; align-items:center;">
+      <div style="flex:1 1 400px; min-width:280px;">
+        <div class="eyebrow" style="margin-bottom:14px;">Coverage area</div>
+        <h2 class="disp" style="font-size:34px; font-weight:800; margin:0 0 20px;">Based in Kelowna.<br>Reaching the whole Valley.</h2>
+        <p style="color:var(--ink-dim); font-size:16px; line-height:1.65; max-width:440px; margin:0 0 28px;">Summit Charge is headquartered in Kelowna and dispatches throughout the Okanagan. Outside the zone? Ask — long hauls are often still possible.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <span style="padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; color:var(--ink-dim); font-weight:600;">Kelowna</span>
+          <span style="padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; color:var(--ink-dim); font-weight:600;">West Kelowna</span>
+          <span style="padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; color:var(--ink-dim); font-weight:600;">Lake Country</span>
+          <span style="padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; color:var(--ink-dim); font-weight:600;">Vernon</span>
+          <span style="padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; color:var(--ink-dim); font-weight:600;">Penticton</span>
+        </div>
+      </div>
+
+      <div style="flex:0 1 460px; min-width:300px;">
+        <div class="card" style="padding:36px; position:relative; min-height:280px;">
+          <svg width="100%" height="260" viewBox="0 0 400 260" aria-hidden="true">
+            <path d="M200 130 L130 60" stroke="#2c2d31" stroke-width="2"/>
+            <path d="M200 130 L100 150" stroke="#2c2d31" stroke-width="2"/>
+            <path d="M200 130 L260 200" stroke="#2c2d31" stroke-width="2"/>
+            <path d="M200 130 L300 90" stroke="#2c2d31" stroke-width="2"/>
+            <path d="M200 130 L320 150" stroke="#2c2d31" stroke-width="2"/>
+            <circle cx="200" cy="130" r="10" fill="#e8752f"/>
+            <circle cx="130" cy="60" r="6" fill="none" stroke="#f4f3f1" stroke-width="2"/>
+            <circle cx="100" cy="150" r="6" fill="none" stroke="#f4f3f1" stroke-width="2"/>
+            <circle cx="260" cy="200" r="6" fill="none" stroke="#f4f3f1" stroke-width="2"/>
+            <circle cx="300" cy="90" r="6" fill="none" stroke="#f4f3f1" stroke-width="2"/>
+            <circle cx="320" cy="150" r="6" fill="none" stroke="#f4f3f1" stroke-width="2"/>
+            <text x="200" y="118" fill="#e8752f" font-size="12" font-family="Inter" font-weight="700" text-anchor="middle">KELOWNA HQ</text>
+            <text x="130" y="48" fill="#a7a6ab" font-size="11" font-family="Inter" text-anchor="middle">Vernon</text>
+            <text x="90" y="168" fill="#a7a6ab" font-size="11" font-family="Inter" text-anchor="end">West Kelowna</text>
+            <text x="270" y="220" fill="#a7a6ab" font-size="11" font-family="Inter" text-anchor="middle">Penticton</text>
+            <text x="300" y="78" fill="#a7a6ab" font-size="11" font-family="Inter" text-anchor="middle">Lake Country</text>
+            <text x="330" y="168" fill="#a7a6ab" font-size="11" font-family="Inter" text-anchor="start">Beyond</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CTA BAND ===== -->
+  <div style="background:var(--bg-3); border-top:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; overflow:hidden;">
+    <svg width="400" height="400" viewBox="0 0 400 400" style="position:absolute; top:-100px; left:-100px; opacity:0.4;" aria-hidden="true">
+      <path d="M0 200 L120 200 L160 160 L160 100" stroke="#e8752f" stroke-width="2" fill="none" opacity="0.5"/>
+      <circle cx="160" cy="100" r="5" fill="#e8752f"/>
+    </svg>
+    <div class="wrap" style="position:relative; z-index:1; padding-top:80px; padding-bottom:80px; display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:space-between;">
+      <div style="flex:1 1 360px;">
+        <h2 class="disp" style="font-size:32px; font-weight:800; margin:0 0 12px;">Need power today?</h2>
+        <p style="color:var(--ink-dim); font-size:16px; margin:0;">Call direct or scan the code below to reach us on the spot.</p>
+      </div>
+      <div style="display:flex; align-items:center; gap:28px; flex-wrap:wrap;">
+        <img src="qr-code.png" alt="QR code linking to summitcharge.ca" width="120" height="120" style="border-radius:8px; border:1px solid var(--line-strong); display:block;">
+        <a href="tel:5879999505" class="btn btn-fill" style="font-size:17px; padding:18px 34px;">587-999-9505</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div id="contact" class="wrap" style="padding-top:72px; padding-bottom:48px;">
+    <div style="display:flex; flex-wrap:wrap; gap:48px; justify-content:space-between; margin-bottom:48px;">
+      <div style="flex:1 1 280px; max-width:320px;">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <path d="M50 8 L72 48 L60 48 L50 29 L40 48 L28 48 Z" stroke="#e8752f" stroke-width="6" stroke-linejoin="round" fill="none"/>
+            <path d="M22 72 L40 38 L50 54 L36 54 Z" stroke="#f4f3f1" stroke-width="6" stroke-linejoin="round" fill="none"/>
+            <rect x="46" y="36" width="36" height="32" rx="5" stroke="#e8752f" stroke-width="6" fill="none"/>
+          </svg>
+          <div class="disp" style="font-size:17px; font-weight:800;">SUMMIT<span style="color:#e8752f"> CHARGE</span></div>
+        </div>
+        <p style="color:var(--ink-faint); font-size:13px; line-height:1.6; margin:0;">Portable power, dispatched anywhere across the Okanagan Valley.</p>
+      </div>
+
+      <div style="display:flex; gap:64px; flex-wrap:wrap;">
+        <div>
+          <div style="font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:700; margin-bottom:16px;">Contact</div>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:14px; color:var(--ink-dim);">
+            <a href="tel:5879999505" style="color:var(--ink-dim);">587-999-9505</a>
+            <a href="mailto:summitcharge.ylw@gmail.com" style="color:var(--ink-dim);">summitcharge.ylw@gmail.com</a>
+            <span>Kelowna, British Columbia</span>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:700; margin-bottom:16px;">Company</div>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:14px; color:var(--ink-dim);">
+            <a href="#services" style="color:var(--ink-dim);">Services</a>
+            <a href="#how" style="color:var(--ink-dim);">How it works</a>
+            <a href="#coverage" style="color:var(--ink-dim);">Coverage</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="height:1px; background:var(--line); margin-bottom:24px;"></div>
+    <div style="display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; font-size:12px; color:var(--ink-faint);">
+      <span>© 2026 Summit Charge. Founded by Dan Spence.</span>
+      <span>www.summitcharge.ca</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
