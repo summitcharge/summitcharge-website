@@ -4,24 +4,17 @@
     {
       "Sid": "SyncSite",
       "Effect": "Allow",
-      "Action": [
-        "s3:PutObject",
-        "s3:GetObject",
-        "s3:DeleteObject",
-        "s3:ListBucket"
-      ],
+      "Action": ["s3:PutObject", "s3:GetObject", "s3:DeleteObject", "s3:ListBucket"],
       "Resource": [
-        "arn:aws:s3:::<YOUR_BUCKET_NAME>",
-        "arn:aws:s3:::<YOUR_BUCKET_NAME>/*"
+        "arn:aws:s3:::summitcharge-ylw-site",
+        "arn:aws:s3:::summitcharge-ylw-site/*"
       ]
     },
     {
       "Sid": "InvalidateCache",
       "Effect": "Allow",
-      "Action": [
-        "cloudfront:CreateInvalidation"
-      ],
-      "Resource": "arn:aws:cloudfront::<YOUR_AWS_ACCOUNT_ID>:distribution/<YOUR_CLOUDFRONT_DISTRIBUTION_ID>"
+      "Action": ["cloudfront:CreateInvalidation"],
+      "Resource": "arn:aws:cloudfront::191228417004:distribution/E3PXNV8S0TDWRK"
     }
   ]
 }

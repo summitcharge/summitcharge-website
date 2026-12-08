@@ -1,0 +1,40 @@
+name: Deploy to AWS (S3 + CloudFront)
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::191228417004:role/summit-charge-deploy
+          aws-region: us-east-2
+
+      - name: Sync site to S3
+        run: |
+          aws s3 sync . s3://summitcharge-ylw-site \
+            --delete \
+            --exclude ".git/*" \
+            --exclude ".github/*" \
+            --exclude "aws/*" \
+            --exclude "*.pkg" \
+            --exclude ".DS_Store" \
+            --exclude "README.md"
+
+      - name: Invalidate CloudFront cache
+        run: |
+          aws cloudfront create-invalidation \
+            --distribution-id E3PXNV8S0TDWRK \
+            --paths "/*"
+
