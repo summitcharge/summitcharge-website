@@ -23,7 +23,7 @@ jobs:
 
       - name: Sync site to S3
         run: |
-          aws s3 sync . s3://summitcharge-ylw-site \
+          aws s3 sync . s3://summitcharge-ylw-site-191228417004-us-east-2-an \
             --delete \
             --exclude ".git/*" \
             --exclude ".github/*" \
